@@ -1,6 +1,6 @@
 # Amazon Review Sentiment Classification
 
-##Authors
+## Authors
 
 -Isaac Coover - https://github.com/icoover95
 -Jasmin Martinez - https://github.com/jmartinez-04
